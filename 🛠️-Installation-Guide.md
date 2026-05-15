@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 Installation is pretty standard. It follows the usual procedure of generating an `.exe` file with an Ahk2exe utility:
 
 ## 🪜 General Steps

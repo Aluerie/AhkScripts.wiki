@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 Welcome to the AhkScripts wiki!
 
 ## 💌 What are these AutoHotKey Scripts ?

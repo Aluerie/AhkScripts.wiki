@@ -1,4 +1,6 @@
 
+<!-- markdownlint-disable MD041 -->
+
 I rarely code with `.ahk` so here are some notes and reminders for future me.
 
 ## 1. Links
