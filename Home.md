@@ -2,7 +2,7 @@
 
 Welcome to the AhkScripts wiki!
 
-## 💌 What are these AutoHotKey Scripts ?
+## 💌 What are these AutoHotkey Scripts ?
 
 Ahk Scripts make any desire in key-binds possible no matter how weird it is. You can overcome any keybind-design problems that developers leave out in their games. I.e.:
 
@@ -11,4 +11,4 @@ Ahk Scripts make any desire in key-binds possible no matter how weird it is. You
 * Elden Ring: kbm controls are just not streamlined well;
 * much more, my desired quirks are in this repo.
 
-I also create custom shortuts for my games (in `shortcuts` folder) so that it launches all the helper apps with proper flags.
+I also create custom shortcuts for my games (in `shortcuts` folder) so that it launches all the helper apps with proper flags.
